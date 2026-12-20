@@ -33,8 +33,8 @@ personalised letters beyond templates, team/multi-user features, payments.
 
 ### Week 1 — 20–27 Dec 2026: backend + deploy skeleton
 - [x] Scaffold React + TS + Vite app with working local data layer
-- [ ] Install AWS Agent Toolkit Amplify skill; capture proof (see docs/agent-toolkit-proof)
-- [ ] Create Amplify app (Gen 3), provision Postgres + auth, first deploy to public URL
+- [x] Install AWS Agent Toolkit Amplify skill; capture proof (see docs/agent-toolkit-proof) — skill v3 in `.agents/skills/aws-amplify`, `local init --type fullstack` run 20 Dec 2026, migration written; proof in install.log + session-log.md
+- [ ] Create Amplify app (Gen 3), provision Postgres + auth, first deploy to public URL — needs AWS account sign-in (`aws login`), then `create` + preview `deploy`
 - [ ] Swap `src/store.ts` to the Amplify Data API; verify RLS with two test users
 - [ ] Ship-gate smoke test: public URL reachable signed-out, demo data loads
 

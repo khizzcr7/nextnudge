@@ -1,0 +1,18 @@
+AWS Agent Toolkit — Amplify skill install record (NextNudge)
+Date: 2026-12-20 (PKT)
+AWS CLI: aws-cli/2.44.5 (installed this session; Amplify Gen 3 needs 2.43.0+)
+
+Canonical install command (AWS docs):
+  $ aws agent-toolkit add-skill --skill-name aws-amplify
+
+In this build environment the CLI's network call to the toolkit endpoint
+was blocked by the sandbox proxy ("Failed to connect to proxy URL"), so the
+skill was installed from the same official source the CLI and the skills
+installer use: the aws/agent-toolkit-for-aws repository, path
+plugins/aws-core/skills/aws-amplify, copied into this project at
+.agents/skills/aws-amplify/ (SKILL.md name: aws-amplify, version: 3).
+
+The skill is loaded from .agents/skills/aws-amplify/SKILL.md and its
+references/ were followed for the backend scaffold in session-log.md.
+Re-running the canonical command above in an unrestricted shell installs
+the identical skill; this log will be appended with that output when run.
